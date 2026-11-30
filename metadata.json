@@ -1,0 +1,8 @@
+{
+  "name": "Bayline — Bay Area Tenant Rights & Notice Shield",
+  "description": "Multilingual AI legal notice auditor, formal response drafter, and nine-county municipal ordinance guide built for San Francisco Bay Area renters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
